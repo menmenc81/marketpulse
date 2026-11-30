@@ -8,19 +8,21 @@
 סורק: סחורות (10 ניירות)
 סורק: קריפטו (10 ניירות)
 ניירות שדולגו (לא נמצאו נתונים): ROKU
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: ELAL.TA"}}}
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: MGDL.TA"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: SAE.TA"}}}
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: PHOE.TA"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: ELAL.TA"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: OPCE.TA"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: HARL.TA"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: CLIS.TA"}}}
-כותרות חדשות: נמצאו ל-35 מתוך 40 מועמדים (yfinance: 34, RSS: 1).
-ניתוח AI הושלם עבור 35 ניירות ערך.
-מצב שוק חלש: S&P 500 מתחת לממוצע 200 יום
-דוחות רבעוניים: תאריך ידוע ל-27 מניות, לא ידוע ל-4, בטווח 7 ימים: 2.
-דולגו בגלל דוחות קרובים: MDB, SAE.TA
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: PHOE.TA"}}}
+כותרות חדשות: נמצאו ל-31 מתוך 40 מועמדים (yfinance: 29, RSS: 2).
+ניתוח AI הושלם עבור 31 ניירות ערך.
+דוחות רבעוניים: תאריך ידוע ל-22 מניות, לא ידוע ל-4, בטווח 7 ימים: 2.
+דולגו בגלל דוחות קרובים: SNOW, SAE.TA
+דולגו בגלל מתיחות (רדיפה אחרי מחיר): SAE.TA (RSI 20)
 מעקב: 0 איתותים נסגרו בריצה זו.
-נרשמו 0 איתותים חדשים למעקב.
-ניתוח סיכון: חשיפה 100.0%, תנודתיות 8.9%, בטא 0.44, הימורים עצמאיים 13.3 מתוך 33.
+מגבלת פוזיציות: פתוחות 30, מקסימום 12. 2 איתותים חדשים ללא גודל פוזיציה.
+נרשמו 2 איתותים חדשים למעקב.
+ניתוח סיכון: חשיפה 100.0%, תנודתיות 8.9%, בטא 0.44, הימורים עצמאיים 13.2 מתוך 33.
 index.html נוצר בהצלחה.
 הודעת טלגרם נשלחה בהצלחה.
 נאספו נתונים פונדמנטליים ל-126 מתוך 126 מניות, נשמר ב-fundamentals/2026-11.csv
