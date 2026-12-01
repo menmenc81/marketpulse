@@ -1,28 +1,23 @@
 אבחון: מפתח ANTHROPIC_API_KEY הגיע לסקריפט
 נאספו 120 כותרות עולמיות. מקורות שנכשלו: 0
-ניתוח תמות AI הושלם: 9 תמות.
+ניתוח תמות עם AI נכשל: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chbnr6oYgGYyWdyhhzNWh"}
 סורק: מניות ארצות הברית (126 ניירות)
 סורק: מניות ישראליות (30 ניירות)
 סורק: קרנות סל ומדדים (30 ניירות)
 סורק: אגרות חוב (16 ניירות)
 סורק: סחורות (10 ניירות)
 סורק: קריפטו (10 ניירות)
-ניירות שדולגו (לא נמצאו נתונים): ROKU
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: SAE.TA"}}}
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: ELAL.TA"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: OPCE.TA"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: SAE.TA"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: HARL.TA"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: CLIS.TA"}}}
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: PHOE.TA"}}}
-כותרות חדשות: נמצאו ל-31 מתוך 40 מועמדים (yfinance: 29, RSS: 2).
-ניתוח AI הושלם עבור 31 ניירות ערך.
-דוחות רבעוניים: תאריך ידוע ל-22 מניות, לא ידוע ל-4, בטווח 7 ימים: 2.
-דולגו בגלל דוחות קרובים: SNOW, SAE.TA
-דולגו בגלל מתיחות (רדיפה אחרי מחיר): SAE.TA (RSI 20)
+כותרות חדשות: נמצאו ל-33 מתוך 40 מועמדים (yfinance: 32, RSS: 1).
+קריאת AI נכשלה: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chbnu8LfJXhEQZReuVLyH"}
+דוחות רבעוניים: תאריך ידוע ל-19 מניות, לא ידוע ל-1, בטווח 7 ימים: 1.
+דולגו בגלל דוחות קרובים: SNOW
 מעקב: 0 איתותים נסגרו בריצה זו.
-מגבלת פוזיציות: פתוחות 30, מקסימום 12. 2 איתותים חדשים ללא גודל פוזיציה.
-נרשמו 2 איתותים חדשים למעקב.
-ניתוח סיכון: חשיפה 100.0%, תנודתיות 8.9%, בטא 0.44, הימורים עצמאיים 13.2 מתוך 33.
+נרשמו 0 איתותים חדשים למעקב.
+ניתוח סיכון: חשיפה 100.0%, תנודתיות 9.0%, בטא 0.43, הימורים עצמאיים 13.3 מתוך 34.
 index.html נוצר בהצלחה.
 הודעת טלגרם נשלחה בהצלחה.
-נאספו נתונים פונדמנטליים ל-126 מתוך 126 מניות, נשמר ב-fundamentals/2026-11.csv
+נאספו נתונים פונדמנטליים ל-126 מתוך 126 מניות, נשמר ב-fundamentals/2026-12.csv
