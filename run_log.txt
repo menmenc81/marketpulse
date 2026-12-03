@@ -1,23 +1,29 @@
 אבחון: מפתח ANTHROPIC_API_KEY הגיע לסקריפט
 נאספו 120 כותרות עולמיות. מקורות שנכשלו: 0
-ניתוח תמות עם AI נכשל: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chbnr6oYgGYyWdyhhzNWh"}
+ניתוח תמות עם AI נכשל: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Che6MWBHF7FTmEZntbGyb"}
 סורק: מניות ארצות הברית (126 ניירות)
 סורק: מניות ישראליות (30 ניירות)
 סורק: קרנות סל ומדדים (30 ניירות)
 סורק: אגרות חוב (16 ניירות)
 סורק: סחורות (10 ניירות)
 סורק: קריפטו (10 ניירות)
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: OPCE.TA"}}}
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: SAE.TA"}}}
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: HARL.TA"}}}
+ניירות שדולגו (לא נמצאו נתונים): ROKU
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: FTAL.TA"}}}
+FTAL.TA: No earnings dates found, symbol may be delisted
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: CLIS.TA"}}}
-כותרות חדשות: נמצאו ל-33 מתוך 40 מועמדים (yfinance: 32, RSS: 1).
-קריאת AI נכשלה: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chbnu8LfJXhEQZReuVLyH"}
-דוחות רבעוניים: תאריך ידוע ל-19 מניות, לא ידוע ל-1, בטווח 7 ימים: 1.
-דולגו בגלל דוחות קרובים: SNOW
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: MGDL.TA"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: OPCE.TA"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: HARL.TA"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: SAE.TA"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: PHOE.TA"}}}
+כותרות חדשות: נמצאו ל-32 מתוך 40 מועמדים (yfinance: 30, RSS: 2).
+קריאת AI נכשלה: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Che6RVZvyFXDqczeNGEdy"}
+דוחות רבעוניים: תאריך ידוע ל-23 מניות, לא ידוע ל-3, בטווח 7 ימים: 2.
+דולגו בגלל דוחות קרובים: AVGO, AZO
 מעקב: 0 איתותים נסגרו בריצה זו.
-נרשמו 0 איתותים חדשים למעקב.
-ניתוח סיכון: חשיפה 100.0%, תנודתיות 9.0%, בטא 0.43, הימורים עצמאיים 13.3 מתוך 34.
+מגבלת פוזיציות: פתוחות 31, מקסימום 12. 1 איתותים חדשים ללא גודל פוזיציה.
+נרשמו 1 איתותים חדשים למעקב.
+ניתוח סיכון: חשיפה 100.0%, תנודתיות 8.9%, בטא 0.44, הימורים עצמאיים 13.1 מתוך 33.
 index.html נוצר בהצלחה.
 הודעת טלגרם נשלחה בהצלחה.
 נאספו נתונים פונדמנטליים ל-126 מתוך 126 מניות, נשמר ב-fundamentals/2026-12.csv
