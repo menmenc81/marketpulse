@@ -1,0 +1,40 @@
+{
+ "start_date": "2026-12-04",
+ "start_capital": 25000.0,
+ "cash": 21375.8625,
+ "positions": [
+  {
+   "ticker": "IOT",
+   "entry_date": "2026-12-04",
+   "gross": 750.0,
+   "amount": 742.5,
+   "last_mtm": 0.0
+  },
+  {
+   "ticker": "ROKU",
+   "entry_date": "2026-12-04",
+   "gross": 2874.1375,
+   "amount": 2845.3961249999998,
+   "last_mtm": 0.0
+  }
+ ],
+ "closed": [],
+ "history": [
+  {
+   "date": "2026-12-04",
+   "equity": 24963.76,
+   "spy_equity": 24750.0,
+   "cash": 21375.86,
+   "n": 2
+  }
+ ],
+ "peak": 25000.0,
+ "paused": false,
+ "realized_pnl": 0.0,
+ "fees_paid": 36.241375,
+ "spy_start": 728.6799926757812,
+ "rules_hash": "ddd092a352",
+ "rules_since": "2026-12-04",
+ "freeze_until": "2027-01-29",
+ "rules_note": ""
+}

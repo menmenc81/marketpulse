@@ -1,24 +1,25 @@
 אבחון: מפתח ANTHROPIC_API_KEY הגיע לסקריפט
-נאספו 120 כותרות עולמיות. מקורות שנכשלו: 0
-ניתוח תמות עם AI נכשל: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chg6rHmyJErAo4nTejKoG"}
+נאספו 119 כותרות עולמיות. מקורות שנכשלו: 0
+ניתוח תמות עם AI נכשל: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChhAe7yzLrWnryUYSZC1Z"}
 סורק: מניות ארצות הברית (126 ניירות)
 סורק: מניות ישראליות (30 ניירות)
 סורק: קרנות סל ומדדים (30 ניירות)
 סורק: אגרות חוב (16 ניירות)
 סורק: סחורות (10 ניירות)
 סורק: קריפטו (10 ניירות)
-ניירות שדולגו (לא נמצאו נתונים): ROKU
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: OPCE.TA"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: MGDL.TA"}}}
-כותרות חדשות: נמצאו ל-31 מתוך 40 מועמדים (yfinance: 31, RSS: 0).
-קריאת AI נכשלה: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chg6v4JxKFnVRWUoZobKN"}
-דוחות רבעוניים: תאריך ידוע ל-19 מניות, לא ידוע ל-1, בטווח 7 ימים: 2.
-דולגו בגלל דוחות קרובים: IOT, AZO
-דולגו בגלל מתיחות (רדיפה אחרי מחיר): TIP (RSI 39), PDBC (RSI 13), BTC-USD (RSI 21)
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: CLIS.TA"}}}
+כותרות חדשות: נמצאו ל-37 מתוך 40 מועמדים (yfinance: 36, RSS: 1).
+קריאת AI נכשלה: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChhAhKBGuxdQ7rpLP7Uov"}
+מצב שוק חלש: S&P 500 מתחת לממוצע 200 יום
+דוחות רבעוניים: תאריך ידוע ל-28 מניות, לא ידוע ל-2, בטווח 7 ימים: 1.
+דולגו בגלל דוחות קרובים: AZO
+דולגו בגלל מתיחות (רדיפה אחרי מחיר): BTC-USD (RSI 23), PDBC (RSI 12), FXI (RSI 24), COIN (RSI 25), BAC (RSI 24)
 מעקב: 0 איתותים נסגרו בריצה זו.
-מגבלת פוזיציות: פתוחות 32, מקסימום 12. 1 איתותים חדשים ללא גודל פוזיציה.
-נרשמו 1 איתותים חדשים למעקב.
-ניתוח סיכון: חשיפה 100.0%, תנודתיות 9.1%, בטא 0.46, הימורים עצמאיים 13.1 מתוך 34.
+נרשמו 2 איתותים חדשים למעקב.
+תיק ניסיוני: תיק ניסיוני (כללי המערכת, עמלה 1% לפעולה, 1 ימים): שווי 24,964 ₪ (-0.1%), אחרי מכירה ומס כ-24,928 ₪ (-0.3%). | נכנסו היום: IOT, ROKU
+ניתוח סיכון: חשיפה 95.5%, תנודתיות 8.6%, בטא 0.42, הימורים עצמאיים 13.4 מתוך 34.
 index.html נוצר בהצלחה.
 הודעת טלגרם נשלחה בהצלחה.
 נאספו נתונים פונדמנטליים ל-126 מתוך 126 מניות, נשמר ב-fundamentals/2026-12.csv
