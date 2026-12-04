@@ -19,6 +19,7 @@ import yfinance as yf
 
 import tech_detail
 import risk_report
+import paper_portfolio
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
@@ -1113,6 +1114,17 @@ def pick_diversified(ranked, themes, n):
     return out
 
 
+def rules_consts():
+    # כללי המערכת שמוגדרים כקפואים: שינוי באחד מהם מאפס את מדידת התיק הניסיוני
+    return {"STOP_SCALE": STOP_SCALE, "MIN_SCORE": MIN_SCORE, "MAX_OPEN_POSITIONS": MAX_OPEN_POSITIONS,
+            "TOTAL_EXPOSURE_CAP_PCT": TOTAL_EXPOSURE_CAP_PCT, "CLASS_MAX_POSITION": CLASS_MAX_POSITION,
+            "MAX_POSITION_PCT": MAX_POSITION_PCT, "RISK_PER_TRADE_PCT": RISK_PER_TRADE_PCT,
+            "SELL_SIGNALS_ENABLED": SELL_SIGNALS_ENABLED, "FILTER_OVEREXTENDED_BUY": FILTER_OVEREXTENDED_BUY,
+            "STOP_COOLDOWN_DAYS": STOP_COOLDOWN_DAYS, "EARNINGS_BLOCK_DAYS": EARNINGS_BLOCK_DAYS,
+            "TRACK_HORIZON_DAYS": TRACK_HORIZON_DAYS, "COMMISSION": paper_portfolio.COMMISSION,
+            "TAX_RATE": paper_portfolio.TAX_RATE, "MODEL_VERSION": MODEL_VERSION}
+
+
 def recent_stops(log, today):
     # נייר שנסגר בסטופ בימים האחרונים: לא נותנים עליו שוב איתות מיד (טעות חוזרת נפוצה)
     out = set()
@@ -1127,7 +1139,7 @@ def recent_stops(log, today):
     return out
 
 
-def apply_capacity(top, log):
+def apply_capacity(top, log, paper=None):
     # תקרת חשיפה כוללת: סך הפוזיציות של כל האיתותים הפתוחים (לא רק של היום) לא עולה על התקרה.
     # בלי זה, כל יום מוסיף עד 100% חדשים, ומי שהולך אחרי כל האיתותים מגיע לחשיפה של כמה מאות אחוזים.
     today_tickers = {p["ticker"] for p in top}
@@ -1136,6 +1148,10 @@ def apply_capacity(top, log):
         pos, _src, _raw = risk_report.load_positions([], [], "", TOTAL_EXPOSURE_CAP_PCT)
         held = sum(x["w"] for x in pos if x["ticker"] not in today_tickers)
         open_now = {x["ticker"] for x in pos}
+    elif paper is not None:
+        # הקיבולת נמדדת מול התיק הניסיוני: מה שהיית מחזיק אילו פעלת בדיוק לפי הכללים
+        held = sum(v for t, v in paper["by_ticker"].items() if t not in today_tickers)
+        open_now = {r["ticker"] for r in log if r.get("status") == "open"}
     else:
         held = sum(r.get("position_pct") or 0 for r in log
                    if r.get("status") == "open" and r.get("shown") and r.get("v") == MODEL_VERSION and r["ticker"] not in today_tickers)
@@ -1143,10 +1159,18 @@ def apply_capacity(top, log):
     fresh = [p for p in top if p["ticker"] not in open_now and p.get("position_pct")]
     if os.path.exists(risk_report.PORTFOLIO_FILE):
         held_n = len({x["ticker"] for x in pos if x["ticker"] not in today_tickers})
+    elif paper is not None:
+        held_n = len([t for t in paper["by_ticker"] if t not in today_tickers])
     else:
         held_n = len({r["ticker"] for r in log if r.get("status") == "open" and r.get("shown")
                       and r.get("v") == MODEL_VERSION and r["ticker"] not in today_tickers})
     slots = max(0, MAX_OPEN_POSITIONS - held_n)
+    if paper is not None and paper.get("paused"):
+        for p in fresh:
+            p["position_pct"] = 0.0
+            p["position_note"] = "כניסות חדשות עצורות: התיק הניסיוני ירד 10% מהשיא. ממתינים להתאוששות."
+        print("כניסות חדשות עצורות (ירידה של 10% מהשיא בתיק הניסיוני).")
+        return
     for p in fresh[slots:]:
         p["position_pct"] = 0.0
         p["position_note"] = (f"אין מקום: כבר יש {held_n} פוזיציות פתוחות (מקסימום {MAX_OPEN_POSITIONS}). "
@@ -1489,6 +1513,15 @@ def pre_trade_checks(p):
     rr = p.get("rr")
     if rr is not None:
         out.append(("ok" if rr >= MIN_RR_CHECK else "fail", f"יחס סיכוי/סיכון {rr:.1f} (מינימום {MIN_RR_CHECK:g})"))
+    try:
+        c = paper_portfolio.COMMISSION * 100
+        risk_pct = abs(p["raw_entry"] - p["raw_stop"]) / p["raw_entry"] * 100
+        rew_pct = abs(p["raw_target"] - p["raw_entry"]) / p["raw_entry"] * 100
+        net_rr = (rew_pct - 2 * c) / (risk_pct + 2 * c)
+        out.append(("ok" if net_rr >= 1.5 else "fail",
+                    f"יחס סיכוי/סיכון אחרי עמלות ({2 * c:g}% הלוך-חזור): {net_rr:.1f} (מינימום 1.5)"))
+    except Exception:
+        pass
     out.append(("ok" if p["score"] >= MIN_SCORE_CHECK else "fail", f"ציון {p['score']} (מינימום מומלץ {MIN_SCORE_CHECK})"))
     out.append(("ok" if p.get("n_sources", 0) >= 3 else "warn", f"{p.get('n_sources', 0)} מקורות מידע בלתי תלויים (מומלץ 3 ומעלה)"))
     if p.get("earnings_soon"):
@@ -2038,12 +2071,23 @@ def main():
     # מעקב ביצועים: כשל כאן לא עוצר את הדשבורד וההתראה
     perf_html, perf_line = "", ""
     log = []
+    paper_html, paper_lines = "", []
     try:
+        today_s = datetime.utcnow().strftime("%Y-%m-%d")
         log = load_log()
         retire_old(log)
         evaluate_open(log)
-        apply_capacity(top, log)
-        log_signals(log, top, themes, datetime.utcnow().strftime("%Y-%m-%d"))
+        pstate = paper_portfolio.init_or_check(paper_portfolio.load(), today_s, rules_consts())
+        paper_portfolio.process_exits(pstate, log, MODEL_VERSION)
+        paper_portfolio.update_pause(pstate)
+        apply_capacity(top, log, paper_portfolio.exposure_info(pstate))
+        log_signals(log, top, themes, today_s)
+        entered = paper_portfolio.enter_new(pstate, log, top, today_s, MODEL_VERSION)
+        paper_portfolio.record(pstate, today_s)
+        paper_portfolio.save(pstate)
+        paper_html = paper_portfolio.build_html(pstate, esc)
+        paper_lines = paper_portfolio.lines(pstate)
+        print("תיק ניסיוני: " + " | ".join(paper_lines[:1]) + (f" | נכנסו היום: {', '.join(entered)}" if entered else ""))
         save_log(log)
         perf_html, perf_line = build_perf(log)
     except Exception as e:
@@ -2060,14 +2104,14 @@ def main():
                     if p["ticker"] == t:
                         p["overlap_note"] = note
             risk_html = risk_report.build_risk_html(rep, src)
-            risk_lines = risk_report.risk_telegram_lines(rep)
+            risk_lines = paper_lines[:2] + [""] + risk_report.risk_telegram_lines(rep)
             print(f"ניתוח סיכון: חשיפה {rep['exposure']}%, תנודתיות {rep['port_vol']}%, בטא {rep['port_beta']}, "
                   f"הימורים עצמאיים {rep['n_eff']} מתוך {rep['n']}.")
     except Exception as e:
         print(f"שגיאה בניתוח סיכון: {e}")
 
     build_html(top, len(candidates), bool(ai_result), counts, themes, theme_source, best=best, perf_html=perf_html,
-               risk_html=risk_html, perf_summary=perf_line)
+               risk_html=paper_html + risk_html, perf_summary=perf_line)
     send_telegram_alert(top, themes, best, perf_line, risk_lines)
 
 
