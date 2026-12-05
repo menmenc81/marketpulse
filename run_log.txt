@@ -1,25 +1,27 @@
 אבחון: מפתח ANTHROPIC_API_KEY הגיע לסקריפט
-נאספו 119 כותרות עולמיות. מקורות שנכשלו: 0
-ניתוח תמות עם AI נכשל: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChhAe7yzLrWnryUYSZC1Z"}
+נאספו 120 כותרות עולמיות. מקורות שנכשלו: 0
+ניתוח תמות עם AI נכשל: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChidfRV8CzPbk67eEu7WK"}
 סורק: מניות ארצות הברית (126 ניירות)
 סורק: מניות ישראליות (30 ניירות)
 סורק: קרנות סל ומדדים (30 ניירות)
 סורק: אגרות חוב (16 ניירות)
 סורק: סחורות (10 ניירות)
 סורק: קריפטו (10 ניירות)
+ניירות שדולגו (לא נמצאו נתונים): ROKU
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: OPCE.TA"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: MGDL.TA"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: CLIS.TA"}}}
-כותרות חדשות: נמצאו ל-37 מתוך 40 מועמדים (yfinance: 36, RSS: 1).
-קריאת AI נכשלה: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChhAhKBGuxdQ7rpLP7Uov"}
+כותרות חדשות: נמצאו ל-38 מתוך 40 מועמדים (yfinance: 37, RSS: 1).
+קריאת AI נכשלה: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChidmL2dZuKggNgos43yU"}
 מצב שוק חלש: S&P 500 מתחת לממוצע 200 יום
-דוחות רבעוניים: תאריך ידוע ל-28 מניות, לא ידוע ל-2, בטווח 7 ימים: 1.
-דולגו בגלל דוחות קרובים: AZO
-דולגו בגלל מתיחות (רדיפה אחרי מחיר): BTC-USD (RSI 23), PDBC (RSI 12), FXI (RSI 24), COIN (RSI 25), BAC (RSI 24)
+דוחות רבעוניים: תאריך ידוע ל-26 מניות, לא ידוע ל-2, בטווח 7 ימים: 2.
+דולגו בגלל דוחות קרובים: COST, AZO
+דולגו בגלל מתיחות (רדיפה אחרי מחיר): BTC-USD (RSI 11), ETH-USD (RSI 12), SOL-USD (RSI 20), BNB-USD (RSI 16), LTC-USD (RSI 30), XRP-USD (RSI 14), ADA-USD (RSI 22), DOGE-USD (RSI 24), AVAX-USD (RSI 19), LINK-USD (RSI 28), FXI (RSI 24), PDBC (RSI 13), COIN (RSI 24)
+$ROKU: possibly delisted; no price data found  (1d 2026-12-04 -> 2026-12-05)
 מעקב: 0 איתותים נסגרו בריצה זו.
-נרשמו 2 איתותים חדשים למעקב.
-תיק ניסיוני: תיק ניסיוני (כללי המערכת, עמלה 1% לפעולה, 1 ימים): שווי 24,964 ₪ (-0.1%), אחרי מכירה ומס כ-24,928 ₪ (-0.3%). | נכנסו היום: IOT, ROKU
-ניתוח סיכון: חשיפה 95.5%, תנודתיות 8.6%, בטא 0.42, הימורים עצמאיים 13.4 מתוך 34.
+נרשמו 1 איתותים חדשים למעקב.
+תיק ניסיוני: תיק ניסיוני (כללי המערכת, עמלה 1% לפעולה, 2 ימים): שווי 24,946 ₪ (-0.2%), אחרי מכירה ומס כ-24,892 ₪ (-0.4%). | נכנסו היום: LMT
+ניתוח סיכון: חשיפה 95.7%, תנודתיות 8.7%, בטא 0.41, הימורים עצמאיים 14.3 מתוך 36.
 index.html נוצר בהצלחה.
 הודעת טלגרם נשלחה בהצלחה.
 נאספו נתונים פונדמנטליים ל-126 מתוך 126 מניות, נשמר ב-fundamentals/2026-12.csv

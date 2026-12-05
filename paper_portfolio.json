@@ -1,7 +1,7 @@
 {
  "start_date": "2026-12-04",
  "start_capital": 25000.0,
- "cash": 21375.8625,
+ "cash": 19578.471879,
  "positions": [
   {
    "ticker": "IOT",
@@ -16,6 +16,13 @@
    "gross": 2874.1375,
    "amount": 2845.3961249999998,
    "last_mtm": 0.0
+  },
+  {
+   "ticker": "LMT",
+   "entry_date": "2026-12-05",
+   "gross": 1797.3906209999998,
+   "amount": 1779.4167147899998,
+   "last_mtm": 0.0
   }
  ],
  "closed": [],
@@ -26,12 +33,19 @@
    "spy_equity": 24750.0,
    "cash": 21375.86,
    "n": 2
+  },
+  {
+   "date": "2026-12-05",
+   "equity": 24945.78,
+   "spy_equity": 24729.62,
+   "cash": 19578.47,
+   "n": 3
   }
  ],
  "peak": 25000.0,
  "paused": false,
  "realized_pnl": 0.0,
- "fees_paid": 36.241375,
+ "fees_paid": 54.21528121,
  "spy_start": 728.6799926757812,
  "rules_hash": "ddd092a352",
  "rules_since": "2026-12-04",
