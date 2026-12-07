@@ -1,6 +1,6 @@
 אבחון: מפתח ANTHROPIC_API_KEY הגיע לסקריפט
 נאספו 120 כותרות עולמיות. מקורות שנכשלו: 0
-ניתוח תמות עם AI נכשל: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChkXLdXTCM9u5X8JFeKXC"}
+ניתוח תמות עם AI נכשל: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChnZWMRM2zqZfhHnLVjsz"}
 סורק: מניות ארצות הברית (126 ניירות)
 סורק: מניות ישראליות (30 ניירות)
 סורק: קרנות סל ומדדים (30 ניירות)
@@ -8,19 +8,17 @@
 סורק: סחורות (10 ניירות)
 סורק: קריפטו (10 ניירות)
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: OPCE.TA"}}}
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: MGDL.TA"}}}
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: CLIS.TA"}}}
-כותרות חדשות: נמצאו ל-38 מתוך 40 מועמדים (yfinance: 37, RSS: 1).
-קריאת AI נכשלה: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChkXPfMBEdEkMP1phUZEL"}
+כותרות חדשות: נמצאו ל-37 מתוך 40 מועמדים (yfinance: 37, RSS: 0).
+קריאת AI נכשלה: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChnZZXUuqfncmXp3u1WvU"}
 מצב שוק חלש: S&P 500 מתחת לממוצע 200 יום
-דוחות רבעוניים: תאריך ידוע ל-26 מניות, לא ידוע ל-2, בטווח 7 ימים: 1.
-דולגו בגלל דוחות קרובים: AZO
-דולגו בגלל מתיחות (רדיפה אחרי מחיר): BTC-USD (RSI 21), ETH-USD (RSI 24), PDBC (RSI 13), FXI (RSI 24), COIN (RSI 24)
-$ROKU: possibly delisted; no price data found  (1d 2026-12-04 -> 2026-12-06)
+דוחות רבעוניים: תאריך ידוע ל-29 מניות, לא ידוע ל-0, בטווח 7 ימים: 2.
+דולגו בגלל דוחות קרובים: COST, AZO
+דולגו בגלל מתיחות (רדיפה אחרי מחיר): BTC-USD (RSI 20), XRP-USD (RSI 25), PDBC (RSI 13)
+$ROKU: possibly delisted; no price data found  (1d 2026-12-04 -> 2026-12-07)
 מעקב: 0 איתותים נסגרו בריצה זו.
-נרשמו 0 איתותים חדשים למעקב.
-תיק ניסיוני: תיק ניסיוני (כללי המערכת, עמלה 1% לפעולה, 3 ימים): שווי 24,946 ₪ (-0.2%), אחרי מכירה ומס כ-24,892 ₪ (-0.4%).
-ניתוח סיכון: חשיפה 95.7%, תנודתיות 8.7%, בטא 0.41, הימורים עצמאיים 14.3 מתוך 36.
+נרשמו 2 איתותים חדשים למעקב.
+תיק ניסיוני: תיק ניסיוני (כללי המערכת, עמלה 1% לפעולה, 4 ימים): שווי 24,913 ₪ (-0.3%), אחרי מכירה ומס כ-24,834 ₪ (-0.7%). | נכנסו היום: SPGI, SHOP
+ניתוח סיכון: חשיפה 95.8%, תנודתיות 8.8%, בטא 0.42, הימורים עצמאיים 14.4 מתוך 37.
 index.html נוצר בהצלחה.
 הודעת טלגרם נשלחה בהצלחה.
 נאספו נתונים פונדמנטליים ל-126 מתוך 126 מניות, נשמר ב-fundamentals/2026-12.csv
