@@ -1,14 +1,14 @@
 {
  "start_date": "2026-12-04",
  "start_capital": 25000.0,
- "cash": 13559.82063092546,
+ "cash": 10184.948035549116,
  "positions": [
   {
    "ticker": "IOT",
    "entry_date": "2026-12-04",
    "gross": 750.0,
    "amount": 742.5,
-   "last_mtm": -1.55
+   "last_mtm": -1.95
   },
   {
    "ticker": "ROKU",
@@ -22,34 +22,48 @@
    "entry_date": "2026-12-05",
    "gross": 1797.3906209999998,
    "amount": 1779.4167147899998,
-   "last_mtm": -1.45
+   "last_mtm": -1.13
   },
   {
    "ticker": "SPGI",
    "entry_date": "2026-12-07",
    "gross": 1745.6245188861694,
    "amount": 1728.1682736973078,
-   "last_mtm": -1.06
+   "last_mtm": -0.73
   },
   {
    "ticker": "SHOP",
    "entry_date": "2026-12-07",
    "gross": 747.6011064526924,
    "amount": 740.1250953881655,
-   "last_mtm": -4.18
+   "last_mtm": -0.99
   },
   {
    "ticker": "PTNR.TA",
    "entry_date": "2026-12-08",
    "gross": 1043.0400270143173,
    "amount": 1032.6096267441742,
-   "last_mtm": 0.0
+   "last_mtm": -0.92
   },
   {
    "ticker": "BNDX",
    "entry_date": "2026-12-08",
    "gross": 2482.385595721359,
    "amount": 2457.5617397641454,
+   "last_mtm": 0.0
+  },
+  {
+   "ticker": "SNPS",
+   "entry_date": "2026-12-09",
+   "gross": 843.9333518488073,
+   "amount": 835.4940183303192,
+   "last_mtm": 0.0
+  },
+  {
+   "ticker": "AMT",
+   "entry_date": "2026-12-09",
+   "gross": 2530.9392435275363,
+   "amount": 2505.629851092261,
    "last_mtm": 0.0
   }
  ],
@@ -89,12 +103,19 @@
    "spy_equity": 24560.81,
    "cash": 13559.82,
    "n": 7
+  },
+  {
+   "date": "2026-12-09",
+   "equity": 24787.82,
+   "spy_equity": 24568.96,
+   "cash": 10184.95,
+   "n": 9
   }
  ],
  "peak": 25000.0,
  "paused": false,
  "realized_pnl": 0.0,
- "fees_paid": 114.40179369074538,
+ "fees_paid": 148.15051964450882,
  "spy_start": 728.6799926757812,
  "rules_hash": "ddd092a352",
  "rules_since": "2026-12-04",
