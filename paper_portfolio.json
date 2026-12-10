@@ -1,14 +1,14 @@
 {
  "start_date": "2026-12-04",
  "start_capital": 25000.0,
- "cash": 10184.948035549116,
+ "cash": 3096.0130631508982,
  "positions": [
   {
    "ticker": "IOT",
    "entry_date": "2026-12-04",
    "gross": 750.0,
    "amount": 742.5,
-   "last_mtm": -1.95
+   "last_mtm": -5.35
   },
   {
    "ticker": "ROKU",
@@ -22,48 +22,62 @@
    "entry_date": "2026-12-05",
    "gross": 1797.3906209999998,
    "amount": 1779.4167147899998,
-   "last_mtm": -1.13
+   "last_mtm": -0.52
   },
   {
    "ticker": "SPGI",
    "entry_date": "2026-12-07",
    "gross": 1745.6245188861694,
    "amount": 1728.1682736973078,
-   "last_mtm": -0.73
+   "last_mtm": -3.43
   },
   {
    "ticker": "SHOP",
    "entry_date": "2026-12-07",
    "gross": 747.6011064526924,
    "amount": 740.1250953881655,
-   "last_mtm": -0.99
+   "last_mtm": -5.43
   },
   {
    "ticker": "PTNR.TA",
    "entry_date": "2026-12-08",
    "gross": 1043.0400270143173,
    "amount": 1032.6096267441742,
-   "last_mtm": -0.92
+   "last_mtm": -0.43
   },
   {
    "ticker": "BNDX",
    "entry_date": "2026-12-08",
    "gross": 2482.385595721359,
    "amount": 2457.5617397641454,
-   "last_mtm": 0.0
+   "last_mtm": 0.14
   },
   {
    "ticker": "SNPS",
    "entry_date": "2026-12-09",
    "gross": 843.9333518488073,
    "amount": 835.4940183303192,
-   "last_mtm": 0.0
+   "last_mtm": -0.82
   },
   {
    "ticker": "AMT",
    "entry_date": "2026-12-09",
    "gross": 2530.9392435275363,
    "amount": 2505.629851092261,
+   "last_mtm": 0.5
+  },
+  {
+   "ticker": "UNG",
+   "entry_date": "2026-12-10",
+   "gross": 914.1991547057293,
+   "amount": 905.057163158672,
+   "last_mtm": 0.0
+  },
+  {
+   "ticker": "XOM",
+   "entry_date": "2026-12-10",
+   "gross": 6174.735817692488,
+   "amount": 6112.988459515564,
    "last_mtm": 0.0
   }
  ],
@@ -110,12 +124,19 @@
    "spy_equity": 24568.96,
    "cash": 10184.95,
    "n": 9
+  },
+  {
+   "date": "2026-12-10",
+   "equity": 24637.2,
+   "spy_equity": 24029.59,
+   "cash": 3096.01,
+   "n": 11
   }
  ],
  "peak": 25000.0,
  "paused": false,
  "realized_pnl": 0.0,
- "fees_paid": 148.15051964450882,
+ "fees_paid": 219.039869368491,
  "spy_start": 728.6799926757812,
  "rules_hash": "ddd092a352",
  "rules_since": "2026-12-04",

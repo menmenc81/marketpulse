@@ -1,6 +1,6 @@
 אבחון: מפתח ANTHROPIC_API_KEY הגיע לסקריפט
-נאספו 120 כותרות עולמיות. מקורות שנכשלו: 0
-ניתוח תמות עם AI נכשל: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChrZzZFYdGsRsLq96Gz4r"}
+נאספו 117 כותרות עולמיות. מקורות שנכשלו: 0
+ניתוח תמות עם AI נכשל: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtbTFCie3TQZxMgZRxZm"}
 סורק: מניות ארצות הברית (126 ניירות)
 סורק: מניות ישראליות (30 ניירות)
 סורק: קרנות סל ומדדים (30 ניירות)
@@ -8,19 +8,15 @@
 סורק: סחורות (10 ניירות)
 סורק: קריפטו (10 ניירות)
 ניירות שדולגו (לא נמצאו נתונים): ROKU
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: ORL.TA"}}}
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: MGDL.TA"}}}
-כותרות חדשות: נמצאו ל-37 מתוך 40 מועמדים (yfinance: 37, RSS: 0).
-קריאת AI נכשלה: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chra3qh6H8HnHkuwMSxX6"}
+כותרות חדשות: נמצאו ל-39 מתוך 40 מועמדים (yfinance: 39, RSS: 0).
+קריאת AI נכשלה: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChtbXYWd8fynK3u66DJ4e"}
 מצב שוק חלש: S&P 500 מתחת לממוצע 200 יום
-דוחות רבעוניים: תאריך ידוע ל-33 מניות, לא ידוע ל-2, בטווח 7 ימים: 1.
-דולגו בגלל דוחות קרובים: ADBE
-דולגו בגלל מתיחות (רדיפה אחרי מחיר): PDBC (RSI 15)
-$ROKU: possibly delisted; no price data found  (1d 2026-12-04 -> 2026-12-09)
+דוחות רבעוניים: תאריך ידוע ל-27 מניות, לא ידוע ל-0, בטווח 7 ימים: 0.
+$ROKU: possibly delisted; no price data found  (1d 2026-12-04 -> 2026-12-10)
 מעקב: 0 איתותים נסגרו בריצה זו.
 נרשמו 2 איתותים חדשים למעקב.
-תיק ניסיוני: תיק ניסיוני (כללי המערכת, עמלה 1% לפעולה, 6 ימים): שווי 24,788 ₪ (-0.8%), אחרי מכירה ומס כ-24,642 ₪ (-1.4%). | נכנסו היום: SNPS, AMT
-ניתוח סיכון: חשיפה 96.0%, תנודתיות 9.1%, בטא 0.44, הימורים עצמאיים 14.4 מתוך 40.
+תיק ניסיוני: תיק ניסיוני (כללי המערכת, עמלה 1% לפעולה, 7 ימים): שווי 24,637 ₪ (-1.5%), אחרי מכירה ומס כ-24,422 ₪ (-2.3%). | נכנסו היום: UNG, XOM
+ניתוח סיכון: חשיפה 96.4%, תנודתיות 8.1%, בטא 0.35, הימורים עצמאיים 15.0 מתוך 42.
 index.html נוצר בהצלחה.
 הודעת טלגרם נשלחה בהצלחה.
 נאספו נתונים פונדמנטליים ל-126 מתוך 126 מניות, נשמר ב-fundamentals/2026-12.csv
