@@ -1,6 +1,6 @@
 אבחון: מפתח ANTHROPIC_API_KEY הגיע לסקריפט
 נאספו 120 כותרות עולמיות. מקורות שנכשלו: 0
-ניתוח תמות עם AI נכשל: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChzEdetbrg5eT4bAJKUZ2"}
+ניתוח תמות עם AI נכשל: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci2GBTpsAh3Q6WE9eX218"}
 סורק: מניות ארצות הברית (126 ניירות)
 סורק: מניות ישראליות (30 ניירות)
 סורק: קרנות סל ומדדים (30 ניירות)
@@ -8,18 +8,21 @@
 סורק: סחורות (10 ניירות)
 סורק: קריפטו (10 ניירות)
 ניירות שדולגו (לא נמצאו נתונים): ROKU
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: BEZQ.TA"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: LUMI.TA"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: MGDL.TA"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: BEZQ.TA"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: CLIS.TA"}}}
 כותרות חדשות: נמצאו ל-38 מתוך 40 מועמדים (yfinance: 38, RSS: 0).
-קריאת AI נכשלה: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChzEhqK2RUNTnMFqr5E2t"}
+קריאת AI נכשלה: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci2GEmwrVnz4XarLG3Q6L"}
 מצב שוק חלש: S&P 500 מתחת לממוצע 200 יום
-דוחות רבעוניים: תאריך ידוע ל-24 מניות, לא ידוע ל-1, בטווח 7 ימים: 0.
-דולגו בגלל מתיחות (רדיפה אחרי מחיר): NOW (RSI 28)
-$ROKU: possibly delisted; no price data found  (1d 2026-12-04 -> 2026-12-13)
-מעקב: 0 איתותים נסגרו בריצה זו.
-נרשמו 0 איתותים חדשים למעקב.
-תיק ניסיוני: תיק ניסיוני (כללי המערכת, עמלה 1% לפעולה, 10 ימים): שווי 24,265 ₪ (-2.9%), אחרי מכירה ומס כ-24,061 ₪ (-3.8%).
-ניתוח סיכון: חשיפה 96.3%, תנודתיות 9.2%, בטא 0.45, הימורים עצמאיים 15.4 מתוך 44.
+דוחות רבעוניים: תאריך ידוע ל-27 מניות, לא ידוע ל-2, בטווח 7 ימים: 0.
+דולגו בגלל מתיחות (רדיפה אחרי מחיר): BAC (RSI 19), JPM (RSI 25)
+$ROKU: possibly delisted; no price data found  (1d 2026-12-04 -> 2026-12-14)
+מעקב: 1 איתותים נסגרו בריצה זו.
+מגבלת פוזיציות: פתוחות 11, מקסימום 12. 1 איתותים חדשים ללא גודל פוזיציה.
+נרשמו 2 איתותים חדשים למעקב.
+תיק ניסיוני: תיק ניסיוני (כללי המערכת, עמלה 1% לפעולה, 11 ימים): שווי 24,188 ₪ (-3.2%), אחרי מכירה ומס כ-23,964 ₪ (-4.1%). | נכנסו היום: LUMI.TA
+ניתוח סיכון: חשיפה 96.2%, תנודתיות 8.8%, בטא 0.41, הימורים עצמאיים 15.5 מתוך 44.
 index.html נוצר בהצלחה.
 הודעת טלגרם נשלחה בהצלחה.
 נאספו נתונים פונדמנטליים ל-126 מתוך 126 מניות, נשמר ב-fundamentals/2026-12.csv
