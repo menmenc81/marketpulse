@@ -8,7 +8,7 @@
    "entry_date": "2026-12-04",
    "gross": 750.0,
    "amount": 742.5,
-   "last_mtm": -4.7
+   "last_mtm": -4.28
   },
   {
    "ticker": "ROKU",
@@ -22,21 +22,21 @@
    "entry_date": "2026-12-05",
    "gross": 1797.3906209999998,
    "amount": 1779.4167147899998,
-   "last_mtm": -2.81
+   "last_mtm": -6.2
   },
   {
    "ticker": "SPGI",
    "entry_date": "2026-12-07",
    "gross": 1745.6245188861694,
    "amount": 1728.1682736973078,
-   "last_mtm": -6.88
+   "last_mtm": -8.43
   },
   {
    "ticker": "SHOP",
    "entry_date": "2026-12-07",
    "gross": 747.6011064526924,
    "amount": 740.1250953881655,
-   "last_mtm": 5.62
+   "last_mtm": 8.16
   },
   {
    "ticker": "PTNR.TA",
@@ -50,35 +50,35 @@
    "entry_date": "2026-12-08",
    "gross": 2482.385595721359,
    "amount": 2457.5617397641454,
-   "last_mtm": 0.61
+   "last_mtm": 0.62
   },
   {
    "ticker": "SNPS",
    "entry_date": "2026-12-09",
    "gross": 843.9333518488073,
    "amount": 835.4940183303192,
-   "last_mtm": 0.77
+   "last_mtm": -0.39
   },
   {
    "ticker": "AMT",
    "entry_date": "2026-12-09",
    "gross": 2530.9392435275363,
    "amount": 2505.629851092261,
-   "last_mtm": 1.13
+   "last_mtm": 1.76
   },
   {
    "ticker": "UNG",
    "entry_date": "2026-12-10",
    "gross": 914.1991547057293,
    "amount": 905.057163158672,
-   "last_mtm": -1.61
+   "last_mtm": -2.86
   },
   {
    "ticker": "AVGO",
    "entry_date": "2026-12-11",
    "gross": 826.7670410917701,
    "amount": 818.4993706808524,
-   "last_mtm": 0.96
+   "last_mtm": 0.67
   },
   {
    "ticker": "BEZQ.TA",
@@ -92,14 +92,14 @@
    "entry_date": "2026-12-11",
    "gross": 1336.200481827959,
    "amount": 1322.8384770096795,
-   "last_mtm": -5.68
+   "last_mtm": -7.54
   },
   {
    "ticker": "ABNB",
    "entry_date": "2026-12-12",
    "gross": 1481.0733326597592,
    "amount": 1466.2625993331617,
-   "last_mtm": -1.5
+   "last_mtm": -5.01
   },
   {
    "ticker": "LUMI.TA",
@@ -196,6 +196,13 @@
    "date": "2026-12-14",
    "equity": 24187.58,
    "spy_equity": 23781.64,
+   "cash": 1816.65,
+   "n": 15
+  },
+  {
+   "date": "2026-12-16",
+   "equity": 24038.97,
+   "spy_equity": 23387.64,
    "cash": 1816.65,
    "n": 15
   }
