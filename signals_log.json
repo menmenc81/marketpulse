@@ -2687,9 +2687,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -22.15,
-"mtm_date": "2026-12-15",
-"spy_ret": -8.72
+"mtm": -17.41,
+"mtm_date": "2026-12-16",
+"spy_ret": -8.32
 },
 {
 "date": "2026-11-14",
@@ -2717,9 +2717,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -3.45,
-"mtm_date": "2026-12-15",
-"spy_ret": -8.72
+"mtm": -0.56,
+"mtm_date": "2026-12-16",
+"spy_ret": -8.32
 },
 {
 "date": "2026-11-14",
@@ -2746,9 +2746,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -12.49,
-"mtm_date": "2026-12-15",
-"spy_ret": -8.72
+"mtm": -11.87,
+"mtm_date": "2026-12-16",
+"spy_ret": -8.32
 },
 {
 "date": "2026-11-14",
@@ -2810,9 +2810,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -12.32,
-"mtm_date": "2026-12-15",
-"spy_ret": -8.72
+"mtm": -12.53,
+"mtm_date": "2026-12-16",
+"spy_ret": -8.32
 },
 {
 "date": "2026-11-15",
@@ -2839,9 +2839,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -6.53,
-"mtm_date": "2026-12-15",
-"spy_ret": -8.72
+"mtm": -6.74,
+"mtm_date": "2026-12-16",
+"spy_ret": -8.32
 },
 {
 "date": "2026-11-16",
@@ -2868,9 +2868,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -4.82,
-"mtm_date": "2026-12-15",
-"spy_ret": -6.94
+"mtm": -5.45,
+"mtm_date": "2026-12-16",
+"spy_ret": -6.53
 },
 {
 "date": "2026-11-17",
@@ -2898,9 +2898,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -0.68,
-"mtm_date": "2026-12-15",
-"spy_ret": -5.99
+"mtm": -0.76,
+"mtm_date": "2026-12-16",
+"spy_ret": -5.58
 },
 {
 "date": "2026-11-17",
@@ -2961,9 +2961,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -7.41,
-"mtm_date": "2026-12-15",
-"spy_ret": -5.99
+"mtm": -8.42,
+"mtm_date": "2026-12-16",
+"spy_ret": -5.58
 },
 {
 "date": "2026-11-17",
@@ -2991,9 +2991,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -6.18,
-"mtm_date": "2026-12-15",
-"spy_ret": -5.99
+"mtm": -7.43,
+"mtm_date": "2026-12-16",
+"spy_ret": -5.58
 },
 {
 "date": "2026-11-17",
@@ -3054,9 +3054,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -8.85,
-"mtm_date": "2026-12-15",
-"spy_ret": -5.7
+"mtm": -9.24,
+"mtm_date": "2026-12-16",
+"spy_ret": -5.29
 },
 {
 "date": "2026-11-18",
@@ -3084,9 +3084,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": 13.23,
-"mtm_date": "2026-12-15",
-"spy_ret": -5.7
+"mtm": 13.89,
+"mtm_date": "2026-12-16",
+"spy_ret": -5.29
 },
 {
 "date": "2026-11-18",
@@ -3147,9 +3147,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": 6.02,
-"mtm_date": "2026-12-15",
-"spy_ret": -3.81
+"mtm": 2.5,
+"mtm_date": "2026-12-16",
+"spy_ret": -3.39
 },
 {
 "date": "2026-11-20",
@@ -3177,9 +3177,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": 21.54,
-"mtm_date": "2026-12-15",
-"spy_ret": -0.18
+"mtm": 26.09,
+"mtm_date": "2026-12-16",
+"spy_ret": 0.26
 },
 {
 "date": "2026-11-20",
@@ -3206,9 +3206,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -5.28,
-"mtm_date": "2026-12-15",
-"spy_ret": -0.18
+"mtm": -3.87,
+"mtm_date": "2026-12-16",
+"spy_ret": 0.26
 },
 {
 "date": "2026-11-20",
@@ -3235,9 +3235,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -7.33,
-"mtm_date": "2026-12-15",
-"spy_ret": -0.18
+"mtm": -7.1,
+"mtm_date": "2026-12-16",
+"spy_ret": 0.26
 },
 {
 "date": "2026-11-24",
@@ -3262,9 +3262,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": 0.17,
-"mtm_date": "2026-12-15",
-"spy_ret": -4.2
+"mtm": 0.07,
+"mtm_date": "2026-12-16",
+"spy_ret": -3.78
 },
 {
 "date": "2026-11-24",
@@ -3290,9 +3290,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -0.1,
-"mtm_date": "2026-12-15",
-"spy_ret": -4.2
+"mtm": -0.07,
+"mtm_date": "2026-12-16",
+"spy_ret": -3.78
 },
 {
 "date": "2026-11-24",
@@ -3321,9 +3321,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -5.63,
-"mtm_date": "2026-12-15",
-"spy_ret": -4.2
+"mtm": -5.82,
+"mtm_date": "2026-12-16",
+"spy_ret": -3.78
 },
 {
 "date": "2026-11-24",
@@ -3351,9 +3351,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": 1.95,
-"mtm_date": "2026-12-14",
-"spy_ret": -2.97
+"mtm": 3.05,
+"mtm_date": "2026-12-16",
+"spy_ret": -3.78
 },
 {
 "date": "2026-11-24",
@@ -3379,9 +3379,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": 22.47,
-"mtm_date": "2026-12-14",
-"spy_ret": -2.97
+"mtm": 19.53,
+"mtm_date": "2026-12-16",
+"spy_ret": -3.78
 },
 {
 "date": "2026-11-25",
@@ -3408,9 +3408,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": 11.6,
-"mtm_date": "2026-12-15",
-"spy_ret": -3.92
+"mtm": 13.62,
+"mtm_date": "2026-12-16",
+"spy_ret": -3.5
 },
 {
 "date": "2026-11-25",
@@ -3437,9 +3437,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -6.58,
-"mtm_date": "2026-12-15",
-"spy_ret": -3.92
+"mtm": -6.22,
+"mtm_date": "2026-12-16",
+"spy_ret": -3.5
 },
 {
 "date": "2026-11-25",
@@ -3466,9 +3466,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -13.38,
-"mtm_date": "2026-12-15",
-"spy_ret": -3.92
+"mtm": -13.79,
+"mtm_date": "2026-12-16",
+"spy_ret": -3.5
 },
 {
 "date": "2026-11-25",
@@ -3494,9 +3494,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": 0.27,
-"mtm_date": "2026-12-15",
-"spy_ret": -3.92
+"mtm": 0.11,
+"mtm_date": "2026-12-16",
+"spy_ret": -3.5
 },
 {
 "date": "2026-11-26",
@@ -3525,9 +3525,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": 8.78,
-"mtm_date": "2026-12-15",
-"spy_ret": -3.92
+"mtm": 11.58,
+"mtm_date": "2026-12-16",
+"spy_ret": -3.5
 },
 {
 "date": "2026-11-26",
@@ -3554,9 +3554,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -0.73,
-"mtm_date": "2026-12-15",
-"spy_ret": -3.92
+"mtm": -0.88,
+"mtm_date": "2026-12-16",
+"spy_ret": -3.5
 },
 {
 "date": "2026-11-26",
@@ -3584,9 +3584,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -8.78,
-"mtm_date": "2026-12-15",
-"spy_ret": -3.92
+"mtm": -9.14,
+"mtm_date": "2026-12-16",
+"spy_ret": -3.5
 },
 {
 "date": "2026-11-27",
@@ -3614,9 +3614,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": 7.27,
-"mtm_date": "2026-12-14",
-"spy_ret": -4.24
+"mtm": 4.69,
+"mtm_date": "2026-12-16",
+"spy_ret": -5.04
 },
 {
 "date": "2026-11-27",
@@ -3645,9 +3645,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": 15.9,
-"mtm_date": "2026-12-14",
-"spy_ret": -4.24
+"mtm": 18.1,
+"mtm_date": "2026-12-16",
+"spy_ret": -5.04
 },
 {
 "date": "2026-11-28",
@@ -3676,9 +3676,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": 4.57,
-"mtm_date": "2026-12-15",
-"spy_ret": -5.46
+"mtm": 7.49,
+"mtm_date": "2026-12-16",
+"spy_ret": -5.04
 },
 {
 "date": "2026-11-30",
@@ -3707,9 +3707,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": 7.59,
-"mtm_date": "2026-12-15",
-"spy_ret": -6.05
+"mtm": 14.56,
+"mtm_date": "2026-12-16",
+"spy_ret": -5.64
 },
 {
 "date": "2026-11-30",
@@ -3737,9 +3737,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": 7.54,
-"mtm_date": "2026-12-14",
-"spy_ret": -4.84
+"mtm": 4.1,
+"mtm_date": "2026-12-16",
+"spy_ret": -5.64
 },
 {
 "date": "2026-12-03",
@@ -3764,9 +3764,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -0.01,
-"mtm_date": "2026-12-14",
-"spy_ret": -5.65
+"mtm": -0.47,
+"mtm_date": "2026-12-16",
+"spy_ret": -6.44
 },
 {
 "date": "2026-12-04",
@@ -3792,9 +3792,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": 11.17,
-"mtm_date": "2026-12-14",
-"spy_ret": -4.21
+"mtm": 10.41,
+"mtm_date": "2026-12-16",
+"spy_ret": -5.01
 },
 {
 "date": "2026-12-04",
@@ -3820,9 +3820,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -4.28,
-"mtm_date": "2026-12-15",
-"spy_ret": -5.43
+"mtm": -6.53,
+"mtm_date": "2026-12-16",
+"spy_ret": -5.01
 },
 {
 "date": "2026-12-04",
@@ -3873,9 +3873,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -6.2,
-"mtm_date": "2026-12-15",
-"spy_ret": -5.43
+"mtm": -8.2,
+"mtm_date": "2026-12-16",
+"spy_ret": -5.01
 },
 {
 "date": "2026-12-07",
@@ -3901,9 +3901,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -8.43,
-"mtm_date": "2026-12-15",
-"spy_ret": -4.52
+"mtm": -8.88,
+"mtm_date": "2026-12-16",
+"spy_ret": -4.1
 },
 {
 "date": "2026-12-07",
@@ -3929,9 +3929,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": 8.16,
-"mtm_date": "2026-12-15",
-"spy_ret": -4.52
+"mtm": 7.94,
+"mtm_date": "2026-12-16",
+"spy_ret": -4.1
 },
 {
 "date": "2026-12-08",
@@ -3957,9 +3957,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -2.86,
-"mtm_date": "2026-12-14",
-"spy_ret": -3.72
+"mtm": -1.46,
+"mtm_date": "2026-12-16",
+"spy_ret": -4.52
 },
 {
 "date": "2026-12-08",
@@ -3984,9 +3984,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": 0.62,
-"mtm_date": "2026-12-15",
-"spy_ret": -4.94
+"mtm": 0.52,
+"mtm_date": "2026-12-16",
+"spy_ret": -4.52
 },
 {
 "date": "2026-12-09",
@@ -4012,9 +4012,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -0.39,
-"mtm_date": "2026-12-15",
-"spy_ret": -4.99
+"mtm": 1.35,
+"mtm_date": "2026-12-16",
+"spy_ret": -4.57
 },
 {
 "date": "2026-12-09",
@@ -4040,9 +4040,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": 1.76,
-"mtm_date": "2026-12-15",
-"spy_ret": -4.99
+"mtm": 2.69,
+"mtm_date": "2026-12-16",
+"spy_ret": -4.57
 },
 {
 "date": "2026-12-10",
@@ -4067,9 +4067,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -2.86,
-"mtm_date": "2026-12-15",
-"spy_ret": -2.12
+"mtm": -1.88,
+"mtm_date": "2026-12-16",
+"spy_ret": -1.69
 },
 {
 "date": "2026-12-10",
@@ -4128,9 +4128,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": 0.67,
-"mtm_date": "2026-12-15",
-"spy_ret": -2.37
+"mtm": 3.75,
+"mtm_date": "2026-12-16",
+"spy_ret": -1.94
 },
 {
 "date": "2026-12-11",
@@ -4156,9 +4156,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": 0.32,
-"mtm_date": "2026-12-14",
-"spy_ret": -1.11
+"mtm": -1.32,
+"mtm_date": "2026-12-16",
+"spy_ret": -1.94
 },
 {
 "date": "2026-12-11",
@@ -4185,9 +4185,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -7.54,
-"mtm_date": "2026-12-15",
-"spy_ret": -2.37
+"mtm": -8.87,
+"mtm_date": "2026-12-16",
+"spy_ret": -1.94
 },
 {
 "date": "2026-12-12",
@@ -4213,9 +4213,9 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -5.01,
-"mtm_date": "2026-12-15",
-"spy_ret": -2.37
+"mtm": -5.17,
+"mtm_date": "2026-12-16",
+"spy_ret": -1.94
 },
 {
 "date": "2026-12-14",
@@ -4240,7 +4240,10 @@
 "cluster": "LUMI.TA|buy",
 "shown": true,
 "status": "open",
-"v": 5
+"v": 5,
+"mtm": -2.01,
+"mtm_date": "2026-12-16",
+"spy_ret": -0.84
 },
 {
 "date": "2026-12-14",
@@ -4267,7 +4270,10 @@
 "cluster": "war_escalation|buy",
 "shown": true,
 "status": "open",
-"v": 5
+"v": 5,
+"mtm": 3.0,
+"mtm_date": "2026-12-16",
+"spy_ret": -0.84
 },
 {
 "date": "2026-12-16",
