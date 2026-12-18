@@ -8,7 +8,7 @@
    "entry_date": "2026-12-04",
    "gross": 750.0,
    "amount": 742.5,
-   "last_mtm": -6.5
+   "last_mtm": -1.12
   },
   {
    "ticker": "ROKU",
@@ -22,91 +22,91 @@
    "entry_date": "2026-12-05",
    "gross": 1797.3906209999998,
    "amount": 1779.4167147899998,
-   "last_mtm": -7.78
+   "last_mtm": -7.09
   },
   {
    "ticker": "SPGI",
    "entry_date": "2026-12-07",
    "gross": 1745.6245188861694,
    "amount": 1728.1682736973078,
-   "last_mtm": -6.61
+   "last_mtm": -5.41
   },
   {
    "ticker": "SHOP",
    "entry_date": "2026-12-07",
    "gross": 747.6011064526924,
    "amount": 740.1250953881655,
-   "last_mtm": 8.0
+   "last_mtm": 6.95
   },
   {
    "ticker": "PTNR.TA",
    "entry_date": "2026-12-08",
    "gross": 1043.0400270143173,
    "amount": 1032.6096267441742,
-   "last_mtm": 0.13
+   "last_mtm": -1.92
   },
   {
    "ticker": "BNDX",
    "entry_date": "2026-12-08",
    "gross": 2482.385595721359,
    "amount": 2457.5617397641454,
-   "last_mtm": 0.47
+   "last_mtm": -1.7
   },
   {
    "ticker": "SNPS",
    "entry_date": "2026-12-09",
    "gross": 843.9333518488073,
    "amount": 835.4940183303192,
-   "last_mtm": 0.48
+   "last_mtm": 5.65
   },
   {
    "ticker": "AMT",
    "entry_date": "2026-12-09",
    "gross": 2530.9392435275363,
    "amount": 2505.629851092261,
-   "last_mtm": 3.93
+   "last_mtm": 4.21
   },
   {
    "ticker": "UNG",
    "entry_date": "2026-12-10",
    "gross": 914.1991547057293,
    "amount": 905.057163158672,
-   "last_mtm": -2.06
+   "last_mtm": -7.97
   },
   {
    "ticker": "AVGO",
    "entry_date": "2026-12-11",
    "gross": 826.7670410917701,
    "amount": 818.4993706808524,
-   "last_mtm": 3.76
+   "last_mtm": 11.92
   },
   {
    "ticker": "BEZQ.TA",
    "entry_date": "2026-12-11",
    "gross": 1385.5793704992511,
    "amount": 1371.7235767942586,
-   "last_mtm": -0.53
+   "last_mtm": -0.05
   },
   {
    "ticker": "CMG",
    "entry_date": "2026-12-11",
    "gross": 1336.200481827959,
    "amount": 1322.8384770096795,
-   "last_mtm": -11.63
+   "last_mtm": -13.79
   },
   {
    "ticker": "ABNB",
    "entry_date": "2026-12-12",
    "gross": 1481.0733326597592,
    "amount": 1466.2625993331617,
-   "last_mtm": -3.9
+   "last_mtm": -3.78
   },
   {
    "ticker": "LUMI.TA",
    "entry_date": "2026-12-14",
    "gross": 2081.92235339576,
    "amount": 2061.1031298618027,
-   "last_mtm": -2.34
+   "last_mtm": -3.17
   }
  ],
  "closed": [
@@ -210,6 +210,13 @@
    "date": "2026-12-17",
    "equity": 24048.28,
    "spy_equity": 23645.1,
+   "cash": 1816.65,
+   "n": 15
+  },
+  {
+   "date": "2026-12-18",
+   "equity": 24065.15,
+   "spy_equity": 24425.97,
    "cash": 1816.65,
    "n": 15
   }
