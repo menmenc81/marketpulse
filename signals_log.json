@@ -3351,8 +3351,8 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": 13.75,
-"mtm_date": "2026-12-18",
+"mtm": 11.16,
+"mtm_date": "2026-12-21",
 "spy_ret": 1.2
 },
 {
@@ -3379,8 +3379,8 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": 19.61,
-"mtm_date": "2026-12-18",
+"mtm": 16.79,
+"mtm_date": "2026-12-21",
 "spy_ret": 1.2
 },
 {
@@ -3614,8 +3614,8 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": 2.58,
-"mtm_date": "2026-12-18",
+"mtm": 0.47,
+"mtm_date": "2026-12-21",
 "spy_ret": -0.13
 },
 {
@@ -3645,8 +3645,8 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": 27.36,
-"mtm_date": "2026-12-18",
+"mtm": 23.51,
+"mtm_date": "2026-12-21",
 "spy_ret": -0.13
 },
 {
@@ -3737,8 +3737,8 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": 3.0,
-"mtm_date": "2026-12-18",
+"mtm": 0.89,
+"mtm_date": "2026-12-21",
 "spy_ret": -0.75
 },
 {
@@ -3764,8 +3764,8 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -0.03,
-"mtm_date": "2026-12-18",
+"mtm": -2.81,
+"mtm_date": "2026-12-21",
 "spy_ret": -1.6
 },
 {
@@ -3792,8 +3792,8 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": 10.41,
-"mtm_date": "2026-12-18",
+"mtm": 8.21,
+"mtm_date": "2026-12-21",
 "spy_ret": -0.09
 },
 {
@@ -3957,8 +3957,8 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -2.05,
-"mtm_date": "2026-12-18",
+"mtm": -3.29,
+"mtm_date": "2026-12-21",
 "spy_ret": 0.42
 },
 {
@@ -4156,8 +4156,8 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -1.66,
-"mtm_date": "2026-12-18",
+"mtm": -1.54,
+"mtm_date": "2026-12-21",
 "spy_ret": 3.13
 },
 {
@@ -4241,8 +4241,8 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -3.7,
-"mtm_date": "2026-12-18",
+"mtm": -4.26,
+"mtm_date": "2026-12-21",
 "spy_ret": 4.3
 },
 {
@@ -4271,8 +4271,8 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": 2.25,
-"mtm_date": "2026-12-18",
+"mtm": 4.87,
+"mtm_date": "2026-12-21",
 "spy_ret": 4.3
 },
 {
@@ -4298,8 +4298,8 @@
 "shown": true,
 "status": "open",
 "v": 5,
-"mtm": -2.94,
-"mtm_date": "2026-12-18",
+"mtm": -5.25,
+"mtm_date": "2026-12-21",
 "spy_ret": 4.49
 },
 {
@@ -4349,6 +4349,31 @@
 "ext_atr": 1.26,
 "position_pct": 0.0,
 "cluster": "AMZN|buy",
+"shown": true,
+"status": "open",
+"v": 5
+},
+{
+"date": "2026-12-21",
+"ticker": "TXN",
+"asset_class": "מניות ארצות הברית",
+"direction": "buy",
+"score": 47,
+"entry": 299.9,
+"stop": 224.4072,
+"target": 413.1393,
+"comps": {
+"price": 46.0,
+"tech": 100.0,
+"analyst": 54.9
+},
+"n_sources": 2,
+"discount_pct": 14,
+"earnings_days": 36,
+"rsi": 55.5,
+"ext_atr": 1.69,
+"position_pct": 0.0,
+"cluster": "TXN|buy",
 "shown": true,
 "status": "open",
 "v": 5
