@@ -1,6 +1,6 @@
 אבחון: מפתח ANTHROPIC_API_KEY הגיע לסקריפט
 נאספו 120 כותרות עולמיות. מקורות שנכשלו: 0
-ניתוח תמות עם AI נכשל: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiNMvESZ1pa1pvVT4zyEq"}
+ניתוח תמות עם AI נכשל: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiQDFomkMyW3yegqcnUCd"}
 סורק: מניות ארצות הברית (126 ניירות)
 סורק: מניות ישראליות (30 ניירות)
 סורק: קרנות סל ומדדים (30 ניירות)
@@ -8,16 +8,18 @@
 סורק: סחורות (10 ניירות)
 סורק: קריפטו (10 ניירות)
 ניירות שדולגו (לא נמצאו נתונים): ROKU
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: PTNR.TA"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: ORL.TA"}}}
-כותרות חדשות: נמצאו ל-38 מתוך 40 מועמדים (yfinance: 38, RSS: 0).
-קריאת AI נכשלה: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiNMyK2hyLbcNib5GGmj5"}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: POLI.TA"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: SAE.TA"}}}
+כותרות חדשות: נמצאו ל-36 מתוך 40 מועמדים (yfinance: 35, RSS: 1).
+קריאת AI נכשלה: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiQDKsysGwZDzZbrVFtsW"}
 דוחות רבעוניים: תאריך ידוע ל-30 מניות, לא ידוע ל-1, בטווח 7 ימים: 0.
-$ROKU: possibly delisted; no price data found  (1d 2026-12-04 -> 2026-12-25)
+$ROKU: possibly delisted; no price data found  (1d 2026-12-04 -> 2026-12-26)
 מעקב: 0 איתותים נסגרו בריצה זו.
-מגבלת פוזיציות: פתוחות 14, מקסימום 12. 1 איתותים חדשים ללא גודל פוזיציה.
-נרשמו 1 איתותים חדשים למעקב.
-תיק ניסיוני: תיק ניסיוני (כללי המערכת, עמלה 1% לפעולה, 21 ימים): שווי 24,503 ₪ (-2.0%), אחרי מכירה ומס כ-24,277 ₪ (-2.9%).
-ניתוח סיכון: חשיפה 96.3%, תנודתיות 9.2%, בטא 0.44, הימורים עצמאיים 16.1 מתוך 46.
+נרשמו 0 איתותים חדשים למעקב.
+תיק ניסיוני: תיק ניסיוני (כללי המערכת, עמלה 1% לפעולה, 22 ימים): שווי 24,524 ₪ (-1.9%), אחרי מכירה ומס כ-24,297 ₪ (-2.8%).
+ניתוח סיכון: חשיפה 96.3%, תנודתיות 9.0%, בטא 0.42, הימורים עצמאיים 16.0 מתוך 46.
 index.html נוצר בהצלחה.
 הודעת טלגרם נשלחה בהצלחה.
 נאספו נתונים פונדמנטליים ל-126 מתוך 126 מניות, נשמר ב-fundamentals/2026-12.csv
