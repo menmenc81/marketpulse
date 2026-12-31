@@ -1,6 +1,6 @@
 אבחון: מפתח ANTHROPIC_API_KEY הגיע לסקריפט
 נאספו 120 כותרות עולמיות. מקורות שנכשלו: 0
-ניתוח תמות עם AI נכשל: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiXrBATAMbBbKFsdz4wWg"}
+ניתוח תמות עם AI נכשל: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiZmeusmnbhBfb9tEffo6"}
 סורק: מניות ארצות הברית (126 ניירות)
 סורק: מניות ישראליות (30 ניירות)
 סורק: קרנות סל ומדדים (30 ניירות)
@@ -8,19 +8,20 @@
 סורק: סחורות (10 ניירות)
 סורק: קריפטו (10 ניירות)
 ניירות שדולגו (לא נמצאו נתונים): ROKU
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: FTAL.TA"}}}
-FTAL.TA: No earnings dates found, symbol may be delisted
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: AZRG.TA"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: ORL.TA"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: PHOE.TA"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: MLSR.TA"}}}
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: STRS.TA"}}}
-כותרות חדשות: נמצאו ל-37 מתוך 40 מועמדים (yfinance: 37, RSS: 0).
-קריאת AI נכשלה: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiXrEGoVA8efg7EzrEG4o"}
-דוחות רבעוניים: תאריך ידוע ל-33 מניות, לא ידוע ל-1, בטווח 7 ימים: 0.
-$ROKU: possibly delisted; no price data found  (1d 2026-12-04 -> 2026-12-30)
-מעקב: 5 איתותים נסגרו בריצה זו.
+כותרות חדשות: נמצאו ל-34 מתוך 40 מועמדים (yfinance: 34, RSS: 0).
+קריאת AI נכשלה: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiZmi7cJMov89aTqepitt"}
+מצב שוק חלש: S&P 500 מתחת לממוצע 200 יום
+דוחות רבעוניים: תאריך ידוע ל-32 מניות, לא ידוע ל-1, בטווח 7 ימים: 0.
+$ROKU: possibly delisted; no price data found  (1d 2026-12-04 -> 2026-12-31)
+מעקב: 1 איתותים נסגרו בריצה זו.
 מגבלת פוזיציות: פתוחות 14, מקסימום 12. 2 איתותים חדשים ללא גודל פוזיציה.
 נרשמו 2 איתותים חדשים למעקב.
-תיק ניסיוני: תיק ניסיוני (כללי המערכת, עמלה 1% לפעולה, 26 ימים): שווי 24,354 ₪ (-2.6%), אחרי מכירה ומס כ-24,129 ₪ (-3.5%).
-ניתוח סיכון: חשיפה 96.0%, תנודתיות 9.7%, בטא 0.4, הימורים עצמאיים 14.7 מתוך 40.
+תיק ניסיוני: תיק ניסיוני (כללי המערכת, עמלה 1% לפעולה, 27 ימים): שווי 24,239 ₪ (-3.0%), אחרי מכירה ומס כ-24,015 ₪ (-3.9%).
+ניתוח סיכון: חשיפה 95.8%, תנודתיות 9.3%, בטא 0.41, הימורים עצמאיים 15.2 מתוך 39.
 index.html נוצר בהצלחה.
 הודעת טלגרם נשלחה בהצלחה.
 נאספו נתונים פונדמנטליים ל-126 מתוך 126 מניות, נשמר ב-fundamentals/2026-12.csv
