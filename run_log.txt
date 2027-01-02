@@ -1,6 +1,6 @@
 אבחון: מפתח ANTHROPIC_API_KEY הגיע לסקריפט
 נאספו 120 כותרות עולמיות. מקורות שנכשלו: 0
-ניתוח תמות עם AI נכשל: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CibhGFPBEdhuUT1LhDcmr"}
+ניתוח תמות עם AI נכשל: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CidVZBKRvHJXqoXzjXHD8"}
 סורק: מניות ארצות הברית (126 ניירות)
 סורק: מניות ישראליות (30 ניירות)
 סורק: קרנות סל ומדדים (30 ניירות)
@@ -12,19 +12,19 @@ HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","desc
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: PHOE.TA"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: FTAL.TA"}}}
 FTAL.TA: No earnings dates found, symbol may be delisted
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: MZTF.TA"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: POLI.TA"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: SAE.TA"}}}
-כותרות חדשות: נמצאו ל-25 מתוך 40 מועמדים (yfinance: 24, RSS: 1).
-קריאת AI נכשלה: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CibhMW4MvSfmoZyPsit3D"}
+כותרות חדשות: נמצאו ל-24 מתוך 40 מועמדים (yfinance: 24, RSS: 0).
+קריאת AI נכשלה: 401 {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CidVerGd25RjWFghfLqrv"}
 מצב שוק חלש: S&P 500 מתחת לממוצע 200 יום
 דוחות רבעוניים: תאריך ידוע ל-18 מניות, לא ידוע ל-1, בטווח 7 ימים: 0.
-דולגו בגלל מתיחות (רדיפה אחרי מחיר): TLT (RSI 17), TLH (RSI 17), EMB (RSI 24), IEF (RSI 26), UNG (RSI 11), AGG (RSI 23), BND (RSI 21), LQD (RSI 22), TIP (RSI 20), INDA (RSI 31)
-$ROKU: possibly delisted; no price data found  (1d 2026-12-04 -> 2027-01-01)
-מעקב: 5 איתותים נסגרו בריצה זו.
-מגבלת פוזיציות: פתוחות 13, מקסימום 12. 2 איתותים חדשים ללא גודל פוזיציה.
-נרשמו 2 איתותים חדשים למעקב.
-תיק ניסיוני: תיק ניסיוני (כללי המערכת, עמלה 1% לפעולה, 28 ימים): שווי 24,149 ₪ (-3.4%), אחרי מכירה ומס כ-23,950 ₪ (-4.2%).
-ניתוח סיכון: חשיפה 95.1%, תנודתיות 10.2%, בטא 0.46, הימורים עצמאיים 15.9 מתוך 35.
+דולגו בגלל מתיחות (רדיפה אחרי מחיר): TLT (RSI 17), EMB (RSI 24), TLH (RSI 17), UNG (RSI 11), AGG (RSI 23), BND (RSI 21), IEF (RSI 26), LQD (RSI 22), AVAX-USD (RSI 23), TIP (RSI 20), MZTF.TA (RSI 5), LTC-USD (RSI 22), INDA (RSI 31)
+$ROKU: possibly delisted; no price data found  (1d 2026-12-04 -> 2027-01-02)
+מעקב: 0 איתותים נסגרו בריצה זו.
+נרשמו 0 איתותים חדשים למעקב.
+תיק ניסיוני: תיק ניסיוני (כללי המערכת, עמלה 1% לפעולה, 29 ימים): שווי 24,149 ₪ (-3.4%), אחרי מכירה ומס כ-23,950 ₪ (-4.2%).
+ניתוח סיכון: חשיפה 95.4%, תנודתיות 10.2%, בטא 0.47, הימורים עצמאיים 16.3 מתוך 37.
 index.html נוצר בהצלחה.
 הודעת טלגרם נשלחה בהצלחה.
 נאספו נתונים פונדמנטליים ל-126 מתוך 126 מניות, נשמר ב-fundamentals/2027-01.csv
